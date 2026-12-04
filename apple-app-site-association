@@ -129,8 +129,11 @@
 					{
                         "/": "/ebm-resources/public/know-your-client/client/index.html*"
                     },
-		{
+		    {
                         "/": "/ebm-resources/public/product-import/client/index.html*"
+                    },
+		    {
+                        "/": "/ebm-resources/public/edeposit-link/client/index.html*"
                     }
                 ]
             },
