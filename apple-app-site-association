@@ -134,6 +134,9 @@
                     },
 		    {
                         "/": "/ebm-resources/public/edeposit-link/client/index.html*"
+                    },
+		    {
+                        "/": "/ebm-resources/public/auth-gateway/dde/client/index.html*"
                     }
                 ]
             },
